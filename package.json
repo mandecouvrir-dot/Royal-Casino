@@ -1,0 +1,19 @@
+{
+  "name": "casino-royale-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/core",
+    "packages/server",
+    "packages/client",
+    "packages/desktop"
+  ],
+  "scripts": {
+    "dev:server": "npm run dev --workspace=@casino/server",
+    "dev:client": "npm run dev --workspace=@casino/client",
+    "build": "npm run build --workspace=@casino/core && npm run build --workspace=@casino/server && npm run build --workspace=@casino/client",
+    "test:core": "npm run test --workspace=@casino/core",
+    "pc": "npm run build && npm run start --workspace=@casino/desktop",
+    "pc:build": "npm run build && npm run dist --workspace=@casino/desktop"
+  }
+}
