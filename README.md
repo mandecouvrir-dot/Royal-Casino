@@ -55,8 +55,8 @@
 
 ```bash
 # 1. Clone this repository
-git clone <your-repo-url>
-cd royal-casino
+git clone https://github.com/mandecouvrir-dot/Royal-Casino.git
+cd Royal-Casino
 
 # 2. Install all workspace dependencies
 npm install
